@@ -1,0 +1,7 @@
+# Core data + plotting
+numpy>=1.23
+pandas>=2.0
+matplotlib>=3.7
+
+# Image loading / resizing
+Pillow>=10.0
