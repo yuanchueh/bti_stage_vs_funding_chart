@@ -1,7 +1,18 @@
-# Core data + plotting
+# Core data
 numpy>=1.23
 pandas>=2.0
-matplotlib>=3.7
 
-# Image loading / resizing
+# Image processing
 Pillow>=10.0
+
+# Interactive chart + web app
+plotly>=5.18
+dash>=2.14
+dash-auth>=2.0
+
+# Production WSGI server (used by Render, Railway, Fly.io, etc.)
+gunicorn>=21.0
+
+# Static image export (PNG + SVG)
+# kaleido v1+ requires Chrome; pin to 0.2.1 which ships a standalone binary.
+kaleido==0.2.1

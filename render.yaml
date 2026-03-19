@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: bti-portfolio-map
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server --workers 1 --threads 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      # Set these manually in the Render dashboard → Environment tab.
+      # Do NOT put real credentials here — this file is committed to git.
+      - key: DASH_USERNAME
+        sync: false   # Render will prompt you to set this in the dashboard
+      - key: DASH_PASSWORD
+        sync: false   # Render will prompt you to set this in the dashboard

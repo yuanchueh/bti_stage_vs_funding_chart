@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Generated outputs
+exports/
+.charts/
+
+# Backups
+bti_stage_vs_funding_chart_backup_*/
+
+# Kaleido / plotly cache
+.plotly/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
